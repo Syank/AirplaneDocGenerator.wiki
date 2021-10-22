@@ -3,6 +3,6 @@
 
 
 ### Com a validação do Login realizada, será exibida a tela Home.
-Nela é possível realizar a criação de usuários, através do Menu.
-Também são exibidas as funcionalidades: Criar Documento, Administrar Documento e Gerar Documento. Gera o PDF do manual desejado em suas versões FULL e DELTA.
+### Nela é possível realizar a criação de usuários, através do Menu.
+### Também são exibidas as funcionalidades: Criar Documento, Administrar Documento e Gerar Documento. Gera o PDF do manual desejado em suas versões FULL e DELTA.
 ![02-Home](https://raw.githubusercontent.com/Syank/AirplaneDocGenerator/main/doc/mockups/sprint%201/Home.png)
