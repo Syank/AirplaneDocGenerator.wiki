@@ -4,6 +4,6 @@
 ### * Ver a lista de variações e acessá-las;
 ### * Ver se há alguma inconsistência no projeto;
 ### * Ir para a tela de edição da Codelist ou de criação de Revisões;
-### * Exportar o projeto.
+### * Exportar o projeto. (Ainda não disponível)
 
 ![06-Edicao Projeto](https://raw.githubusercontent.com/Syank/AirplaneDocGenerator/main/doc/mockups/sprint%202/GerirManual.png)
