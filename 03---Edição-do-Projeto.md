@@ -5,4 +5,4 @@
 * Ver se há alguma inconsistência no projeto;
 * Ir para a tela de edição da Codelist ou de criação de Revisões;
 * Exportar o porjeto.
-*![06-Edicao Projeto](https://raw.githubusercontent.com/Syank/AirplaneDocGenerator/main/doc/mockups/sprint%202/GerirManual.png)
+![06-Edicao Projeto](https://raw.githubusercontent.com/Syank/AirplaneDocGenerator/main/doc/mockups/sprint%202/GerirManual.png)
