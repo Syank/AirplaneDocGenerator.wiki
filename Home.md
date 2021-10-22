@@ -11,7 +11,7 @@ Também são exibidas as funcionalidades: Criar Documento, Administrar Documento
 
 ![02-Home](https://raw.githubusercontent.com/Syank/AirplaneDocGenerator/main/doc/mockups/sprint%201/Home.png)
 
-> Criar Documento: Possibilita a criação de um projeto de manual totalmente novo ou a importação de um já existente, bem como a inclusão de um arquivo contento uma Codelist pronta, caso deseje.
+## Criar Documento: Possibilita a criação de um projeto de manual totalmente novo ou a importação de um já existente, bem como a inclusão de um arquivo contento uma Codelist pronta, caso deseje.
 
 ![03-Criar Manual](https://raw.githubusercontent.com/Syank/AirplaneDocGenerator/main/doc/mockups/sprint%201/MenuNovoDoc.png)
 
