@@ -3,7 +3,7 @@
 ### Erros durante a criação de um projeto
 Ao criar um novo projeto, verifique se:
 - O nome que se deseja atribuir ao novo projeto é único, isto é, não existe outro no sistema com o mesmo nome
-- O arquivo da codelist escolhido está no [formato correto](Formato-correto-da-codelist)
+- O arquivo da codelist escolhido está no [formato correto](#Formato-correto-da-codelist)
 - O arquivo da codelist possuí um ***Sheet*** com o mesmo nome escolhido para o projeto
 
 ### Erros durante a importação de um projeto
