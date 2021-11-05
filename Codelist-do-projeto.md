@@ -10,7 +10,7 @@ As codelists guardam toda a informação sobre o projeto e suas variações de m
 
 À direita da tabela está um campo de busca de linhas, onde você pode escolher o critério de filtro para pesquisar linhas
 
-Logo abaixo estão alguns botões de administração da codelist. O botão de exportar irá salvar uma copia da codelist do tipo ***.xlsx*** em seu computador, no local escolhido. O botão de importar permite substituir a codelist atual por uma nova, importada de um arquivo ***.xlsx*** válido. Você pode consultar o formato válido de uma codelist [aqui]()
+Logo abaixo estão alguns botões de administração da codelist. O botão de exportar irá salvar uma copia da codelist do tipo ***.xlsx*** em seu computador, no local escolhido. O botão de importar permite substituir a codelist atual por uma nova, importada de um arquivo ***.xlsx*** válido. Você pode consultar o formato válido de uma codelist [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/Erros-e-problemas-que-podem-surgir-durante-a-utiliza%C3%A7%C3%A3o-do-sistema#formato-correto-da-codelist)
 
 O botão de criar nova linha irá exibir a janela abaixo, onde você deve preencher todos os campos obrigatórios (já mencionados) e selecionar um arquivo para associar com a linha
 
