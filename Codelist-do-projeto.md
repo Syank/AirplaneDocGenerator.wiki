@@ -22,11 +22,28 @@ O botão de criar nova linha irá exibir a janela abaixo, onde você deve preenc
 
 As linhas possuem funcionalidades próprias, você pode editá-la ou associar arquivos a elas
 
-Toda linha deve possuir um arquivo associado, quando o ícone
-
-### Revisão
-Ao clicar no botão de revisão, uma nova coluna irá surgir, onde você deverá selecionar as linhas em que deseja aplicar a revisão
+Toda linha deve possuir um arquivo associado, quando o ícone de arquivo estiver vermelho, isso significa que não existe um arquivo associado à ela. Para resolver essa situação, você deverá clicar no ícone, onde uma janela de seleção de arquivos irá permitir escolher um arquivo ***.pdf*** em seu computador para associar com a linha
 
 <p align="center">
-    <img src="https://github.com/Syank/AirplaneDocGenerator/blob/documentation/doc/wikiImages/revisaoselecionar.png" width="800"/>
+    <img src="https://github.com/Syank/AirplaneDocGenerator/blob/documentation/doc/wikiImages/linha.png" width="800"/>
 </p>
+
+Após a associação, o ícone de arquivo da linha em questão deverá ficar verde, indicando que a linha agora possuí um arquivo
+
+<p align="center">
+    <img src="https://github.com/Syank/AirplaneDocGenerator/blob/documentation/doc/wikiImages/linhacomarquivo.png" width="800"/>
+</p>
+
+As informações da linha também podem ser editadas. Caso uma coluna da linha não seja preenchida, será mantido o seu valor original, isso com exceção das colunas não obrigatórias já mencionadas, ***Nº Subseção*** e ***Subseção***, que, caso não tenham seus valores preenchidos, confirmar a atualização das informações da linha fará com que sejam atribuído a elas valores vazios
+
+<p align="center">
+    <img src="https://github.com/Syank/AirplaneDocGenerator/blob/documentation/doc/wikiImages/editandolinha.png" width="800"/>
+</p>
+
+Valendo ressaltar algumas informações importantes: 
+- A coluna ***Remarks*** da linha possuí um padrão bem estabelecido para declarar o seu valor, na imagem acima é possível ver que existem dois remarks associados com a linha, ***-50 (Mars), -60(Satrun)***, sendo separados pela vírgula. Para declarar um remark, deve-se escrever neste padrão: **-XX (APELIDO)**, separando vários remarks por vírgula, onde X são números e APELIDO deve ser o apelido do remark.
+
+- Desta forma, ao declarar um novo remark, o sistema automaticamente irá identificá-lo e criar sua visualização na lista de variações na [página de administração](https://github.com/Syank/AirplaneDocGenerator/wiki/P%C3%A1gina-de-gerenciamento-do-projeto) do projeto
+
+### Revisão
+Revisões são feitas a partir da janela da codelist, mas para facilitar a organização, separamos em outro tópico que você pode consultar [aqui]()
