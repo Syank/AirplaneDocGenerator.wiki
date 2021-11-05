@@ -22,5 +22,5 @@ Ao importar uma nova codelist a um projeto já existente, verifique se:
 A codelist deve possuir as seguintes colunas, com o mesmo nome, conforme a imagem abaixo
 
 <p align="center">
-    <img src="" width="800"/>
+    <img src="https://github.com/Syank/AirplaneDocGenerator/blob/documentation/doc/wikiImages/colunascodelist.png" width="800"/>
 </p>
