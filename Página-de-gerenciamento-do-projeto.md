@@ -25,4 +25,4 @@ Temos uma seção separada para falarmos sobre a ***Codelist***, você pode aces
 ### Revisões
 Clicando no botão **Revisões**, é apresentada uma janela com a lista de todas as revisões feitas naquele projeto. Para cada item da lista estão disponíveis a informação da versão da revisão, a data de quando foi feita e uma descrição escrita pelo usuário no momento da revisão
 
-As revisões são feitas a partir da janela da ***Codeslit*** e um guia separado para explicar seu funcionamento pode ser acessado clicando [aqui]()
+As revisões são feitas a partir da janela da ***Codeslit*** e um guia separado para explicar seu funcionamento pode ser acessado clicando [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/Criando-revis%C3%B5es)
