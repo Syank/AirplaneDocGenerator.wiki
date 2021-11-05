@@ -52,4 +52,4 @@ Para mais informações sobre possíveis erros, clique [aqui]()
 
 <h1></h1>
 
-Após a criação bem sucedida, o projeto deverá estar listado na [lista de seleção de projetos]()
+Após a criação bem sucedida, o projeto deverá estar listado na [lista de seleção de projetos](https://github.com/Syank/AirplaneDocGenerator/wiki/Listagem-de-projetos)
