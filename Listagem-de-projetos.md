@@ -8,5 +8,5 @@ A partir da [página home](https://github.com/Syank/AirplaneDocGenerator/wiki/P%
 
 Aqui você tem acesso a lista dos projetos do sistema, podendo pesquisar por seu nome
 
-Ao selecionar um projeto, na direita é possível ver a descrição do projeto e um botão para selecionar ele e ir para sua [página de administração]()
+Ao selecionar um projeto, na direita é possível ver a descrição do projeto e um botão para selecionar ele e ir para sua [página de administração](https://github.com/Syank/AirplaneDocGenerator/wiki/P%C3%A1gina-de-gerenciamento-do-projeto)
 
