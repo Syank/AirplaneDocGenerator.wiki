@@ -26,7 +26,7 @@ Opcionalmente, você pode importar uma ***Codelist*** para aquele novo projeto, 
 #### Possíveis erros que podem ocorrer
 Caso a ***Codelist*** escolhida não esteja de acordo com o padrão, uma mensagem de erro irá informar que um problema ocorreu ao tentar criar o novo projeto
 
-Para mais informações sobre possíveis erros, clique [aqui]()
+Para mais informações sobre possíveis erros, clique [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/Erros-e-problemas-que-podem-surgir-durante-a-utiliza%C3%A7%C3%A3o-do-sistema#erros-durante-a-cria%C3%A7%C3%A3o-de-um-projeto)
 
 <h1></h1>
 
@@ -48,7 +48,7 @@ Caso a ***Codelist*** escolhida não esteja de acordo com o padrão, uma mensage
 
 Se a estrutura de pastas do projeto for inválida com a esperada, uma mensagem irá alertar que ocorreu um problema ao tentar importar o projeto
 
-Para mais informações sobre possíveis erros, clique [aqui]()
+Para mais informações sobre possíveis erros, clique [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/Erros-e-problemas-que-podem-surgir-durante-a-utiliza%C3%A7%C3%A3o-do-sistema#erros-durante-a-importa%C3%A7%C3%A3o-de-um-projeto)
 
 <h1></h1>
 
