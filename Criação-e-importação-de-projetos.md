@@ -21,7 +21,7 @@ Ao escolher a opção de criar um projeto do zero, você será redirecionado par
 Aqui, você deve preencher o campo do nome do projeto adequadamente, no formato XXX-YYYY, sendo X letras e Y números. Por exemplo ABC-1234.
 Note que o nome escolhido do projeto deve ser único e não pode existir um outro já cadastrado com o mesmo nome
 
-Opcionalmente, você pode importar uma ***Codelist*** para aquele novo projeto, mas também pode optar por não importar e montar uma, linha por linha, na página de [gerenciamento do projeto]()
+Opcionalmente, você pode importar uma ***Codelist*** para aquele novo projeto, mas também pode optar por não importar e montar uma, linha por linha, na página de [gerenciamento do projeto](https://github.com/Syank/AirplaneDocGenerator/wiki/P%C3%A1gina-de-gerenciamento-do-projeto)
 
 #### Possíveis erros que podem ocorrer
 Caso a ***Codelist*** escolhida não esteja de acordo com o padrão, uma mensagem de erro irá informar que um problema ocorreu ao tentar criar o novo projeto
