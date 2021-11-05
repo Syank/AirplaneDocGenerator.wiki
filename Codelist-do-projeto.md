@@ -46,4 +46,4 @@ Valendo ressaltar algumas informações importantes:
 - Desta forma, ao declarar um novo remark, o sistema automaticamente irá identificá-lo e criar sua visualização na lista de variações na [página de administração](https://github.com/Syank/AirplaneDocGenerator/wiki/P%C3%A1gina-de-gerenciamento-do-projeto) do projeto
 
 ### Revisão
-Revisões são feitas a partir da janela da codelist, mas para facilitar a organização, separamos em outro tópico que você pode consultar [aqui]()
+Revisões são feitas a partir da janela da codelist, mas para facilitar a organização, separamos em outro tópico que você pode consultar [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/Criando-revis%C3%B5es)
