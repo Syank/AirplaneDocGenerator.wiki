@@ -10,7 +10,7 @@ Essa página pode ser dividida em três partes, na esquerda temos o nome, descri
 
 No meio é exibida a lista de todas as variações. Clicar em um dos botões desta lista irá abrir a ***Codeslit*** sendo filtrada pela variação
 
-Na direita está a situação do projeto, exibindo qualquer problema em relação a integridade das suas linhas na ***Codeslit**, e o botão para exportar o projeto para seu computador
+Na direita está a situação do projeto, exibindo qualquer problema em relação a integridade das suas linhas na **Codeslit**, e o botão para exportar o projeto para seu computador
 
 ### Exportação do projeto
 Ao clicar no botão para exportar o projeto, será requisitado que escolha onde ele deverá ser posto em seu computador. Após escolher, um arquivo compactado do tipo ***.zip*** será movido para o local. O nome do arquivo é o mesmo nome do projeto
