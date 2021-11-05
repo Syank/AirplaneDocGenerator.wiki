@@ -20,7 +20,7 @@ Dentro da pasta principal do arquivo exportado, você encontrará a pasta Master
 ### Codelist
 Ao clicar no botão **Codelist**, uma tabela irá surgir na tela exibindo todas as linhas da ***Codelist*** do projeto
 
-Temos uma seção separada para falarmos sobre a ***Codelist***, você pode acessá-la clicando [aqui]()
+Temos uma seção separada para falarmos sobre a ***Codelist***, você pode acessá-la clicando [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/Codelist-do-projeto)
 
 ### Revisões
 Clicando no botão **Revisões**, é apresentada uma janela com a lista de todas as revisões feitas naquele projeto. Para cada item da lista estão disponíveis a informação da versão da revisão, a data de quando foi feita e uma descrição escrita pelo usuário no momento da revisão
