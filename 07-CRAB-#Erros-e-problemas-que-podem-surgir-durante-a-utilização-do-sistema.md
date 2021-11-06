@@ -3,7 +3,7 @@
 ### ❌ Erros durante a criação de um projeto
 Ao criar um novo projeto, verifique se:
 - O nome do novo projeto é único, isto é, não existe outro no sistema com o mesmo nome;
-- O arquivo da _Codelist_ escolhida está no [formato correto](#Formato-correto-da-codelist);
+- O arquivo da _Codelist_ escolhida está no [formato correto](#✔️-Formato-correto-da-codelist);
 - O arquivo da _Codelist_ possui um ***Sheet*** com o mesmo nome escolhido para o projeto.
 
 ### ❌  Erros durante a importação de um projeto
@@ -17,7 +17,7 @@ Ao importar uma nova codelist a um projeto já existente, verifique se:
 - O arquivo da _Codelist_ escolhido está no [formato correto](#Formato-correto-da-codelist);
 - O arquivo da _Codelist_ possui um ***Sheet*** com o mesmo nome escolhido para o projeto.
 
-### ✔️ Formato correto da _Codelist_
+### ✔️ Formato correto da Codelist
 
 A _Codelist_ deve possuir as seguintes colunas, com o mesmo nome. As colunas dos _remarks_ podem mudar, porque cada manual tem seus _remarks_. Cada _remark_ gera uma nova coluna no arquivo da _Codelist_. Veja um exemplo na imagem abaixo:
 
