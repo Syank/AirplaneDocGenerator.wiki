@@ -16,7 +16,7 @@ Aqui, você pode escrever uma descrição para agregar informações à revisão
 
 <h1></h1>
 
-Ao finalizar a revisão, a mesma poderá ser visualizada clicando no botão **Revisões**, que se encontra na [página de administração](https://github.com/Syank/AirplaneDocGenerator/wiki/P%C3%A1gina-de-gerenciamento-do-projeto) do projeto, resultando na seguinte tela sendo aberta:
+Ao finalizar a revisão, a mesma poderá ser visualizada clicando no botão **Revisões**, que se encontra na [página de administração](https://github.com/Syank/AirplaneDocGenerator/wiki/04-CRAB-%23P%C3%A1gina-de-gerenciamento-do-projeto) do projeto, resultando na seguinte tela sendo aberta:
 
 <p align="center">
     <img src="https://github.com/Syank/AirplaneDocGenerator/blob/documentation/doc/wikiImages/revisoes.png" width="800"/>
