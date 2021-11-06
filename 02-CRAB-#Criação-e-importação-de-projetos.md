@@ -1,6 +1,6 @@
 ## É disponibilizada ao usuário a opção de criar um projeto do zero ou importar um já existente
 
-A partir da [página home](https://github.com/Syank/AirplaneDocGenerator/wiki/P%C3%A1gina-home), clicando na opção mais à esquerda, você será redirecionado para a tela abaixo:
+A partir da [página home](https://github.com/Syank/AirplaneDocGenerator/wiki/01-CRAB-%23P%C3%A1gina-home), clicando na opção mais à esquerda, você será redirecionado para a tela abaixo:
 
 <p align="center">
     <img src="https://github.com/Syank/AirplaneDocGenerator/blob/documentation/doc/wikiImages/tipocriacao.png" width="800"/>
@@ -21,12 +21,12 @@ Ao escolher a opção de criar um projeto do zero, você será redirecionado par
 Aqui, você deve preencher o campo do nome do projeto adequadamente, no formato XXX-YYYY, sendo X letras e Y números. Por exemplo: ABC-1234.
 Note que o nome escolhido do projeto deve ser único, ou seja, não é possível existir um outro já cadastrado com o mesmo nome.
 
-Opcionalmente, você pode importar uma ***Codelist*** para aquele novo projeto, mas também pode optar por não importar e montar uma, linha por linha, na página de [gerenciamento do projeto](https://github.com/Syank/AirplaneDocGenerator/wiki/P%C3%A1gina-de-gerenciamento-do-projeto).
+Opcionalmente, você pode importar uma ***Codelist*** para aquele novo projeto, mas também pode optar por não importar e montar uma, linha por linha, na página de [gerenciamento do projeto](https://github.com/Syank/AirplaneDocGenerator/wiki/04-CRAB-%23P%C3%A1gina-de-gerenciamento-do-projeto).
 
 #### Possíveis erros que podem ocorrer
 Caso a ***Codelist*** escolhida não esteja de acordo com o padrão, uma mensagem de erro irá informar que um problema ocorreu ao tentar criar o novo projeto.
 
-Para mais informações sobre possíveis erros, clique [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/Erros-e-problemas-que-podem-surgir-durante-a-utiliza%C3%A7%C3%A3o-do-sistema#erros-durante-a-cria%C3%A7%C3%A3o-de-um-projeto).
+Para mais informações sobre possíveis erros, clique [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/07-CRAB-%23Erros-e-problemas-que-podem-surgir-durante-a-utiliza%C3%A7%C3%A3o-do-sistema).
 
 <h1></h1>
 
@@ -48,8 +48,8 @@ Caso a ***Codelist*** escolhida não esteja de acordo com o padrão, uma mensage
 
 Se a estrutura de pastas do projeto for inválida, uma mensagem irá alertar que ocorreu um problema ao tentar importá-lo.
 
-Para mais informações sobre possíveis erros, clique [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/Erros-e-problemas-que-podem-surgir-durante-a-utiliza%C3%A7%C3%A3o-do-sistema#erros-durante-a-importa%C3%A7%C3%A3o-de-um-projeto).
+Para mais informações sobre possíveis erros, clique [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/07-CRAB-%23Erros-e-problemas-que-podem-surgir-durante-a-utiliza%C3%A7%C3%A3o-do-sistema).
 
 <h1></h1>
 
-Após a criação, o projeto deverá estar listado na [lista de seleção de projetos](https://github.com/Syank/AirplaneDocGenerator/wiki/Listagem-de-projetos).
+Após a criação, o projeto deverá estar listado na [lista de seleção de projetos](https://github.com/Syank/AirplaneDocGenerator/wiki/03-CRAB-%23Listagem-de-projetos).
