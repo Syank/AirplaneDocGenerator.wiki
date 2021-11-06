@@ -1,6 +1,6 @@
 # 🗃️ A _Codelist_ do projeto contém as informações de como um manual deve ser gerado.
 
-Clicando no botão de _Codelist_ na [página de gerenciamento](https://github.com/Syank/AirplaneDocGenerator/wiki/P%C3%A1gina-de-gerenciamento-do-projeto), a seguinte janela será apresentada
+Clicando no botão de _Codelist_ na [página de gerenciamento](https://github.com/Syank/AirplaneDocGenerator/wiki/04-CRAB-%23P%C3%A1gina-de-gerenciamento-do-projeto), a seguinte janela será apresentada
 
 <p align="center">
     <img src="https://github.com/Syank/AirplaneDocGenerator/blob/documentation/doc/wikiImages/codelistprojeto.png" width="800"/>
@@ -10,7 +10,7 @@ As _codelists_ guardam toda a informação sobre o projeto e as variações que 
 
 À direita da tabela há um campo de busca de linhas, em que você pode escolher o critério de filtro para pesquisar linhas da _Codelist_!
 
-Logo abaixo estão alguns botões de administração da _Codelist_. O botão de exportar salvará uma cópia da _Codelist_ no formato ***.xlsx*** em seu computador, no local escolhido. O botão de importar permite substituir a _Codelist_ atual por uma nova, através de um arquivo ***.xlsx*** válido. Você pode consultar o formato válido de uma codelist [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/Erros-e-problemas-que-podem-surgir-durante-a-utiliza%C3%A7%C3%A3o-do-sistema#formato-correto-da-codelist).
+Logo abaixo estão alguns botões de administração da _Codelist_. O botão de exportar salvará uma cópia da _Codelist_ no formato ***.xlsx*** em seu computador, no local escolhido. O botão de importar permite substituir a _Codelist_ atual por uma nova, através de um arquivo ***.xlsx*** válido. Você pode consultar o formato válido de uma codelist [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/07-CRAB-%23Erros-e-problemas-que-podem-surgir-durante-a-utiliza%C3%A7%C3%A3o-do-sistema#%EF%B8%8F-formato-correto-da-codelist).
 
 O botão de criar nova linha irá exibir a janela abaixo, em que você deve preencher todos os campos obrigatórios (já mencionados) e selecionar um arquivo para associar à linha.
 
@@ -43,7 +43,7 @@ As informações da linha também podem ser editadas. Caso uma coluna da linha n
 Vale ressaltar algumas informações importantes: 
 - A coluna ***Remarks*** da linha possui um padrão bem estabelecido para declarar o seu valor. Na imagem acima é possível ver que existem dois _remarks_ associados à linha, ***-50 (Mars), -60 (Satrun)***, sendo separados pela vírgula. Para declarar um _remark_, deve-se escrever neste padrão: **-XX (APELIDO)**, separando vários _remarks_ por vírgula, onde X são números e APELIDO deve ser o apelido do _remark_.
 
-- Desta forma, ao declarar um novo _remark_, o sistema automaticamente irá identificá-lo e criar sua visualização na lista de variações da [página de administração](https://github.com/Syank/AirplaneDocGenerator/wiki/P%C3%A1gina-de-gerenciamento-do-projeto) do projeto
+- Desta forma, ao declarar um novo _remark_, o sistema automaticamente irá identificá-lo e criar sua visualização na lista de variações da [página de administração](https://github.com/Syank/AirplaneDocGenerator/wiki/04-CRAB-%23P%C3%A1gina-de-gerenciamento-do-projeto) do projeto
 
 ### Revisão
-Revisões são feitas a partir da janela da codelist, mas para facilitar a organização, separamos em outro tópico que você pode consultar [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/Criando-revis%C3%B5es).
+Revisões são feitas a partir da janela da codelist, mas para facilitar a organização, separamos em outro tópico que você pode consultar [aqui](https://github.com/Syank/AirplaneDocGenerator/wiki/06-CRAB-%23Criando-revis%C3%B5es).
