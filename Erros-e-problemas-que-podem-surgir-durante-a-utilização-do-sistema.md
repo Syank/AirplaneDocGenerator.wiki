@@ -1,25 +1,25 @@
 # Durante a utilização da aplicação, problemas podem surgir
 
-### Erros durante a criação de um projeto
+### ❌ Erros durante a criação de um projeto
 Ao criar um novo projeto, verifique se:
-- O nome que se deseja atribuir ao novo projeto é único, isto é, não existe outro no sistema com o mesmo nome
-- O arquivo da codelist escolhido está no [formato correto](#Formato-correto-da-codelist)
-- O arquivo da codelist possuí um ***Sheet*** com o mesmo nome escolhido para o projeto
+- O nome do novo projeto é único, isto é, não existe outro no sistema com o mesmo nome;
+- O arquivo da _Codelist_ escolhida está no [formato correto](#Formato-correto-da-codelist);
+- O arquivo da _Codelist_ possui um ***Sheet*** com o mesmo nome escolhido para o projeto.
 
-### Erros durante a importação de um projeto
+### ❌  Erros durante a importação de um projeto
 Ao importar um projeto, certifique-se que:
-- Não exista outro projeto no sistema com o mesmo nome da pasta do projeto, já que o nome da pasta escolhida será o nome do projeto
-- O nome da pasta é um nome de projeto válido, seguindo o padrão XXX-YYYY, onde X são números e Y são letras
-- O arquivo da codelist possuí um ***Sheet*** com o mesmo nome escolhido para o projeto
+- Não exista outro projeto no sistema com o mesmo nome da pasta do projeto, já que o nome da pasta escolhida será o nome do projeto;
+- O nome da pasta é um nome de projeto válido, seguindo o padrão XXX-YYYY, em que X são números e Y são letras;
+- O arquivo da codelist possui um ***Sheet*** com o mesmo nome escolhido para o projeto.
 
-### Erros durante a importação de uma nova codelist
+### ❌ Erros durante a importação de uma nova codelist
 Ao importar uma nova codelist a um projeto já existente, verifique se:
-- O arquivo da codelist escolhido está no [formato correto](#Formato-correto-da-codelist)
-- O arquivo da codelist possuí um ***Sheet*** com o mesmo nome escolhido para o projeto
+- O arquivo da _Codelist_ escolhido está no [formato correto](#Formato-correto-da-codelist);
+- O arquivo da _Codelist_ possui um ***Sheet*** com o mesmo nome escolhido para o projeto.
 
-### Formato correto da codelist
+### ✔️ Formato correto da _Codelist_
 
-A codelist deve possuir as seguintes colunas, com o mesmo nome, conforme a imagem abaixo
+A _Codelist_ deve possuir as seguintes colunas, com o mesmo nome. As colunas dos _remarks_ podem mudar, porque cada manual tem seus _remarks_. Cada _remark_ gera uma nova coluna no arquivo da _Codelist_. Veja um exemplo na imagem abaixo:
 
 <p align="center">
     <img src="https://github.com/Syank/AirplaneDocGenerator/blob/documentation/doc/wikiImages/colunascodelist.png" width="800"/>
