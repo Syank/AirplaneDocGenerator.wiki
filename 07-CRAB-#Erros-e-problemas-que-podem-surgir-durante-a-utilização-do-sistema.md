@@ -3,7 +3,7 @@
 ### ❌ Erros durante a criação de um projeto
 Ao criar um novo projeto, verifique se:
 - O nome do novo projeto é único, isto é, não existe outro no sistema com o mesmo nome;
-- O arquivo da _Codelist_ escolhida está no [formato correto](#✔️-Formato-correto-da-codelist);
+- O arquivo da _Codelist_ escolhida está no [formato correto](#%EF%B8%8F-formato-correto-da-codelist);
 - O arquivo da _Codelist_ possui um ***Sheet*** com o mesmo nome escolhido para o projeto.
 
 ### ❌  Erros durante a importação de um projeto
@@ -14,7 +14,7 @@ Ao importar um projeto, certifique-se que:
 
 ### ❌ Erros durante a importação de uma nova codelist
 Ao importar uma nova codelist a um projeto já existente, verifique se:
-- O arquivo da _Codelist_ escolhido está no [formato correto](#Formato-correto-da-codelist);
+- O arquivo da _Codelist_ escolhido está no [formato correto](#%EF%B8%8F-formato-correto-da-codelist);
 - O arquivo da _Codelist_ possui um ***Sheet*** com o mesmo nome escolhido para o projeto.
 
 ### ✔️ Formato correto da Codelist
