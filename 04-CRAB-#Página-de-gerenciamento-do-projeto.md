@@ -15,6 +15,10 @@ Na direita está a situação do projeto, exibindo qualquer problema em relaçã
 ### Exportação do projeto
 Ao clicar no botão para exportar o projeto, será requisitado onde ele deverá ser salvo em seu computador. Após escolher, um arquivo compactado do tipo ***.zip*** será movido para o local. O nome do arquivo é o mesmo nome do projeto.
 
+<p align="center">
+    <img src="https://github.com/Syank/AirplaneDocGenerator/blob/documentation/doc/wikiImages/exportarprojeto.png" width="800"/>
+</p>
+
 Dentro da pasta principal do arquivo exportado, você encontrará as pastas _Master_, _Rev_ e a ***Codelist*** do projeto.
 
 ### _Codelist_
