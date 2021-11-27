@@ -17,6 +17,11 @@ Ao importar uma nova codelist a um projeto já existente, verifique se:
 - O arquivo da _Codelist_ escolhido está no [formato correto](#%EF%B8%8F-formato-correto-da-codelist);
 - O arquivo da _Codelist_ possui um ***Sheet*** com o mesmo nome escolhido para o projeto.
 
+### ❌ Erros durante a geração de manuais
+Ao gerar um manual, verifique se:
+- Todas as linha da codelist do projeto selecionado possuem um arquivo associado.
+- Todos os arquivos da última revisão possuem um arquivo associado.
+
 ### ✔️ Formato correto da Codelist
 
 A _Codelist_ deve possuir as seguintes colunas, com o mesmo nome. As colunas dos _remarks_ podem mudar, porque cada manual tem seus _remarks_. Cada _remark_ gera uma nova coluna no arquivo da _Codelist_. Veja um exemplo na imagem abaixo:
