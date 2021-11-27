@@ -12,7 +12,7 @@ Deve-se selecionar as linhas em que se deseja aplicar a revisão. Com as linhas 
     <img src="https://github.com/Syank/AirplaneDocGenerator/blob/documentation/doc/wikiImages/finalizarrevisao.png" width="800"/>
 </p>
 
-Aqui, você pode escrever uma descrição para agregar informações à revisão. Além disso, deve-se selecionar os novos arquivos que serão associas às linhas escolhidas, da mesma forma como se associa arquivos a uma linha na codelist. Ícones em vermelho significam que ainda não foi escolhido um arquivo novo para a linha.
+Aqui, você pode escrever uma descrição para agregar informações à revisão. Além disso, deve-se selecionar os novos arquivos que serão associas às linhas escolhidas, da mesma forma como se associa arquivos a uma linha na codelist. Ícones em vermelho significam que ainda não foi escolhido um arquivo novo para a linha. Para que a revisão possa ser gerada, todas as linhas devem possuir um arquivo atrelado à elas.
 
 <h1></h1>
 
